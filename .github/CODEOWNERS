@@ -1,0 +1,11 @@
+# Governance paths need the owner's review (OPS-DEFENSE-HERMES-001 section 4). Written by tools/github_guard.py.
+/CODEOWNERS @kazbrekker-ai
+/.github/ @kazbrekker-ai
+/AGENTS.md @kazbrekker-ai
+/CLAUDE.md @kazbrekker-ai
+/SECURITY.md @kazbrekker-ai
+/docs/PORTFOLIO.md @kazbrekker-ai
+/docs/HERMES*.md @kazbrekker-ai
+/docs/operations/defense/ @kazbrekker-ai
+/hardening/github-guard.json @kazbrekker-ai
+/tools/github_guard.py @kazbrekker-ai
